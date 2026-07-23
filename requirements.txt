@@ -1,0 +1,14 @@
+# --- AI 두뇌 (필수) ---
+anthropic>=0.39.0
+
+# --- 음성 입력 STT (선택: 없으면 텍스트 모드로 자동 폴백) ---
+# 로컬/무료. 최초 실행 시 모델을 자동 다운로드한다.
+faster-whisper>=1.0.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24
+
+# --- 음성 출력 TTS (선택) ---
+# macOS는 내장 `say`를 우선 사용하므로 아래 없이도 음성 출력 가능.
+# Windows/Linux 음성 출력용:
+pyttsx3>=2.90
